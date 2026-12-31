@@ -16,7 +16,7 @@
 // }
 
 
-// tabular method 
+// tabulation method  == bottom - up dp = iterative dp
 class Solution{
 
     public int fib(int n ){
