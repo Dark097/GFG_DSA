@@ -1,13 +1,26 @@
 class Solution {
     public int tribonacci(int n) {
-       int[] dp = new int[n+1];
-       return trib(n,dp);
+      if(n==0){
+        return 0;
+      }  
+      else if(n==1){
+        return 1;
+      }
+      else if(n==2){
+        return 1;
+      }
+      else{
+        int first =0;
+        int second=1;
+        int third =1;
+        for(int i=1;i<=n;i++){
+            int fourth = third+first+second;
+            first=second;
+            second=third;
+            third=fourth;
+        }
+        return first;
+
+      }
     }
-    static int trib(int n , int[] dp){
-        if(n<=1) return n;
-        if (n==2) return 1;
-        if(dp[n]!=0) return dp[n];
-        return dp[n] = trib(n-1,dp)+ trib(n-2,dp) + trib(n-3,dp);
-    }
-    
 }

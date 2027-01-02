@@ -9,7 +9,7 @@ Math, Dynamic Programming, Memoization
 
 ### 🚀 Performance
 - **Runtime:** 0 ms
-- **Memory:** 41.8 MB
+- **Memory:** 40.3 MB
 
 ---
 
